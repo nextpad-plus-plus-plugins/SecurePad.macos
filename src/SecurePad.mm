@@ -405,11 +405,19 @@ static void encryptSelection() { cryptSelection(CryptAction::Encrypt); }
 static void decryptSelection() { cryptSelection(CryptAction::Decrypt); }
 
 static void aboutDlg() {
-    showAlert("SecurePad v2.4",
-              "SecurePad can be used to securely encrypt plaintext documents with a key of "
-              "your choice using the Blowfish cipher. Be careful: once encrypted you will only "
-              "be able to decrypt with the key you used!\n\n"
-              "Original Windows plugin by Dominic Tobias (www.dominictobias.com).",
+    showAlert("SecurePad",
+              "SecurePad for Notepad++ (macOS port)\n"
+              "Version 1.0.0\n\n"
+              "Encrypt or decrypt the current document or selection in place, using a key of "
+              "your choice (Blowfish cipher). Be careful: once encrypted you can only decrypt "
+              "with the same key.\n\n"
+              "Features:\n"
+              "- Encrypt / decrypt the whole document\n"
+              "- Encrypt / decrypt the current selection\n"
+              "- Blowfish cipher, byte-compatible with the Windows plugin\n\n"
+              "Original Windows plugin by Dominic Tobias (MIT)\n"
+              "macOS port by Andrey Letov\n"
+              "Project home: https://github.com/nextpad-plus-plus-plugins/SecurePad.macos",
               NSAlertStyleInformational);
 }
 
